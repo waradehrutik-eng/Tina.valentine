@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tina 💖</title>
+<style>
+body {
+  margin: 0;
+  background: #ffc0cb;
+  font-family: 'Comic Sans MS', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  background: #ffe6ee;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+h1 { color: #d63384; font-size: 26px; }
+button {
+  padding: 12px 22px;
+  font-size: 18px;
+  border-radius: 25px;
+  border: none;
+  margin: 10px;
+}
+.yes { background: #ff69b4; color: white; }
+.no { background: white; color: #ff1493; }
+img { width: 180px; margin: 15px 0; }
+</style>
+</head>
+
+<body>
+<div class="container" id="box">
+  <h1 id="q">Tina 💖<br>Will you be my Valentine? 🥰</h1>
+  <img src="https://media.giphy.com/media/l4pTdcifPZLpDjL1e/giphy.gif">
+  <br>
+  <button class="yes" onclick="yes()">YES 💕</button>
+  <button class="no" onclick="no()">NO 🙈</button>
+</div>
+
+<script>
+let i = 0;
+let msgs = [
+ "Are you sure Tina? 🥺",
+ "Pretty please 💗",
+ "Think again cutie 😘",
+ "My heart will cry 💔",
+ "I'll bring chocolates 🍫",
+ "And flowers 🌹",
+ "And unlimited hugs 🤗",
+ "Still no? 🥹",
+ "Last chance my love 😭",
+ "Okay I'm begging 💖"
+];
+
+function no(){
+  document.getElementById("q").innerText =
+    msgs[i < msgs.length ? i++ : msgs.length - 1];
+}
+
+function yes(){
+  document.getElementById("box").innerHTML = `
+    <h1>🎉 Congratulations Tina 🎉</h1>
+    <h1>You are the most lucky and amazing person 💖</h1>
+    <h1>to be my Valentine this year 💑</h1>
+    <h1>I love you from the bottom of my heart ❤️</h1>
+    <img src="https://media.giphy.com/media/3oz8xIsloV7zOmt81G/giphy.gif">
+  `;
+}
+</script>
+</body>
+</html>
